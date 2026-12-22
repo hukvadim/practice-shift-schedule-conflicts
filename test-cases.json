@@ -1,0 +1,48 @@
+[
+  {
+    "id": "normal",
+    "shift": "S01",
+    "duplicate": false,
+    "shortage": false
+  },
+  {
+    "id": "dup",
+    "shift": "S03",
+    "duplicate": true,
+    "shortage": false
+  },
+  {
+    "id": "shortage",
+    "shift": "S06",
+    "duplicate": false,
+    "shortage": true
+  },
+  {
+    "id": "both",
+    "shift": "S11",
+    "duplicate": true,
+    "shortage": true
+  },
+  {
+    "id": "unknown",
+    "assignments": [
+      "E99",
+      "E01"
+    ],
+    "unknown": true,
+    "duplicate": false,
+    "shortage": true
+  },
+  {
+    "id": "blank",
+    "assignments": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "duplicate": false,
+    "shortage": true
+  }
+]
